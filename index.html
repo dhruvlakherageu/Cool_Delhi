@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cool Delhi — Beat the Heat</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar">
+    <div class="nav-logo">🌿 CoolDelhi</div>
+    <ul class="nav-links">
+      <li><a href="#why">Why It's Hot</a></li>
+      <li><a href="#form-section">Get Solutions</a></li>
+      <li><a href="#stats">Impact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-circles">
+      <div class="circle c1"></div>
+      <div class="circle c2"></div>
+      <div class="circle c3"></div>
+    </div>
+
+    <div class="hero-content">
+      <span class="hero-tag">🌡️ Delhi Urban Heat Crisis</span>
+      <h1 class="hero-title">
+        Cool Your Home.<br />
+        <span class="highlight">Cool Delhi.</span>
+      </h1>
+      <p class="hero-subtitle">
+        Delhi's temperature is rising 0.5°C every decade due to urban heat islands.
+        Concrete, traffic, and deforestation are baking our city. 
+        Get personalized, budget-friendly cooling solutions for your home — and help Delhi breathe again.
+      </p>
+      <a href="#form-section" class="cta-btn">
+        Get Personalized Suggestions
+        <span class="btn-arrow">→</span>
+      </a>
+      <div class="hero-stats">
+        <div class="hstat">
+          <strong>+3.4°C</strong>
+          <span>Avg. rise since 1970</span>
+        </div>
+        <div class="hstat-divider"></div>
+        <div class="hstat">
+          <strong>48°C+</strong>
+          <span>Peak summer temp</span>
+        </div>
+        <div class="hstat-divider"></div>
+        <div class="hstat">
+          <strong>2.1 Cr</strong>
+          <span>Homes affected</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="city-card">
+        <div class="city-icon">🏙️</div>
+        <div class="temp-ring">
+          <svg viewBox="0 0 120 120" class="ring-svg">
+            <circle cx="60" cy="60" r="50" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="8"/>
+            <circle cx="60" cy="60" r="50" fill="none" stroke="#4ade80" stroke-width="8"
+              stroke-dasharray="220" stroke-dashoffset="60" stroke-linecap="round"
+              transform="rotate(-90 60 60)" class="ring-progress"/>
+          </svg>
+          <div class="ring-label">42°C<br/><small>Today</small></div>
+        </div>
+        <p class="city-label">South Delhi — Urban Zone</p>
+        <div class="city-badges">
+          <span class="badge red">🔥 Heat Island</span>
+          <span class="badge green">🌿 Act Now</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== WHY DELHI IS HEATING UP ========== -->
+  <section class="why-section" id="why">
+    <div class="section-label">The Problem</div>
+    <h2 class="section-title">Why Delhi Is Heating Up</h2>
+    <p class="section-sub">A city built for 2 million now holds 33 million — and the heat is compounding every year.</p>
+
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon">🏗️</div>
+        <h3>Rapid Concretization</h3>
+        <p>Over 80% of Delhi's surface is now concrete or asphalt, absorbing heat during the day and releasing it at night — keeping the city from ever truly cooling down.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🚗</div>
+        <h3>Vehicle Density</h3>
+        <p>Delhi has one of the highest vehicle-to-road ratios in the world. Over 1.1 crore vehicles emit heat and exhaust gases, creating a heat blanket over the city.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🌳</div>
+        <h3>Declining Green Cover</h3>
+        <p>Tree cover has fallen from 20% in 2000 to under 12% today. Trees provide shade and evapotranspiration — nature's own air conditioner — and we're losing them fast.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">❄️</div>
+        <h3>AC Feedback Loop</h3>
+        <p>More heat → more ACs → more heat released outside. Delhi's ACs collectively push millions of kilowatts of heat outdoors daily, worsening the very problem they solve indoors.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FORM SECTION ========== -->
+  <section class="form-section" id="form-section">
+    <div class="section-label">Your Solutions</div>
+    <h2 class="section-title">Get Personalized Cooling Suggestions</h2>
+    <p class="section-sub">Answer 3 quick questions — we'll generate a custom action plan for your home.</p>
+
+    <div class="form-card">
+      <!-- Area Type -->
+      <div class="form-group">
+        <label class="form-label">🗺️ What type of area do you live in?</label>
+        <div class="option-grid" id="area-options">
+          <button class="option-btn" data-group="area" data-value="urban">
+            <span class="opt-icon">🏙️</span>
+            <span class="opt-title">Urban</span>
+            <span class="opt-sub">Dense city area</span>
+          </button>
+          <button class="option-btn" data-group="area" data-value="residential">
+            <span class="opt-icon">🏘️</span>
+            <span class="opt-title">Residential</span>
+            <span class="opt-sub">Colony / suburb</span>
+          </button>
+          <button class="option-btn" data-group="area" data-value="green">
+            <span class="opt-icon">🌳</span>
+            <span class="opt-title">Green Area</span>
+            <span class="opt-sub">Parks / low density</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- House Type -->
+      <div class="form-group">
+        <label class="form-label">🏠 What type of home do you live in?</label>
+        <div class="option-grid" id="house-options">
+          <button class="option-btn" data-group="house" data-value="apartment">
+            <span class="opt-icon">🏢</span>
+            <span class="opt-title">Apartment</span>
+            <span class="opt-sub">Flat / multi-floor</span>
+          </button>
+          <button class="option-btn" data-group="house" data-value="independent">
+            <span class="opt-icon">🏡</span>
+            <span class="opt-title">Independent House</span>
+            <span class="opt-sub">Kothi / villa / plot</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Budget -->
+      <div class="form-group">
+        <label class="form-label">💰 What's your cooling budget?</label>
+        <div class="option-grid" id="budget-options">
+          <button class="option-btn" data-group="budget" data-value="low">
+            <span class="opt-icon">🪙</span>
+            <span class="opt-title">Low</span>
+            <span class="opt-sub">Under ₹5,000</span>
+          </button>
+          <button class="option-btn" data-group="budget" data-value="medium">
+            <span class="opt-icon">💵</span>
+            <span class="opt-title">Medium</span>
+            <span class="opt-sub">₹5,000 – ₹50,000</span>
+          </button>
+          <button class="option-btn" data-group="budget" data-value="high">
+            <span class="opt-icon">💎</span>
+            <span class="opt-title">High</span>
+            <span class="opt-sub">₹50,000+</span>
+          </button>
+        </div>
+      </div>
+
+      <button class="generate-btn" id="generateBtn" onclick="generateSolutions()">
+        Generate My Solutions 🌿
+      </button>
+    </div>
+  </section>
+
+  <!-- ========== RESULTS SECTION ========== -->
+  <section class="results-section" id="results-section">
+    <div class="results-inner" id="results-inner">
+      <!-- Filled by JavaScript -->
+    </div>
+  </section>
+
+  <!-- ========== STATS SECTION ========== -->
+  <section class="stats-section" id="stats">
+    <div class="section-label">Community Impact</div>
+    <h2 class="section-title">Delhi Is Already Acting</h2>
+    <p class="section-sub">Thousands of homes have already taken steps. Here's the collective impact so far.</p>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-number" data-target="14200">0</div>
+        <div class="stat-label">Homes Cooled</div>
+        <div class="stat-bar"><div class="stat-fill" style="width: 72%"></div></div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number" data-target="38">0</div>
+        <div class="stat-label">Avg. % Electricity Saved</div>
+        <div class="stat-bar"><div class="stat-fill" style="width: 38%"></div></div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number" data-target="6800">0</div>
+        <div class="stat-label">Trees Planted</div>
+        <div class="stat-bar"><div class="stat-fill" style="width: 55%"></div></div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number" data-target="2">0</div>
+        <div class="stat-label">°C Avg. Temp Reduction</div>
+        <div class="stat-bar"><div class="stat-fill" style="width: 40%"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo">🌿 CoolDelhi</div>
+        <p>A student initiative to fight urban heat in India's capital. Built with 💚 for the planet.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Explore</h4>
+        <a href="#why">Why Delhi is Heating</a>
+        <a href="#form-section">Get Solutions</a>
+        <a href="#stats">Community Impact</a>
+      </div>
+      <div class="footer-links">
+        <h4>About</h4>
+        <a href="#">College Project</a>
+        <a href="#">Data Sources</a>
+        <a href="#">Contact Us</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 CoolDelhi — College Environmental Project | Made with purpose 🌍</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
